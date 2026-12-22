@@ -1,0 +1,11 @@
+# Private family site: stay out of search results. Only link-preview fetchers may read the cover page.
+User-agent: facebookexternalhit
+User-agent: Twitterbot
+User-agent: WhatsApp
+User-agent: Slackbot-LinkExpanding
+User-agent: Discordbot
+User-agent: LinkedInBot
+Allow: /
+
+User-agent: *
+Disallow: /
